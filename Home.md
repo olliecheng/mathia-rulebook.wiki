@@ -1,1 +1,1 @@
-Welcome to the mathia-rulebook wiki!
+Welcome to the rulebook for the Mathia Discord server!

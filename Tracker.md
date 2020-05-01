@@ -1,3 +1,5 @@
+↩ Return to [[Roles]]
+
 > **🏡 Town Aligned**
 
 Every night, the Tracker can target a player to learn about the target of their actions, but not their actions.

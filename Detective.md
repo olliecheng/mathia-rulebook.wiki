@@ -1,3 +1,5 @@
+↩ Return to [[Roles]]
+
 > **🏡 Town Aligned**
 
 Every night, the Detective can choose a target to investigate. They will be informed of the target's alignment.

@@ -7,6 +7,8 @@ _**The Mathia Rulebook**_
 **[[How to Play]]**  
 **[[Roles]]**  
 
+**[View Changelog](https://github.com/denosawr/mathia-rulebook/wiki/_history)**  
+**[[Contributing]]**
 
 _Join us on Discord!_  
 <a href="https://discord.gg/HjJCwm5">

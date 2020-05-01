@@ -11,5 +11,5 @@ _**The Mathia Rulebook**_
 **[[Contributing]]**
 
 _Join us on Discord!_  
-<a href="https://discord.gg/HjJCwm5">
+<a href="https://discord.gg/y5QaQA">
 <img src="https://img.shields.io/discord/569859070392270849?logo=discord" alt="chat on Discord"></a>

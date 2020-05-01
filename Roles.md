@@ -13,13 +13,13 @@ L2 is the result. `Player A returns "string"` means that Player A is privately t
 
 L3 is an explanation for why this interaction exists.
 
-## "Ordinary" Roles
+### "Ordinary" Roles
 Ordinary roles have no special abilities.
 - [[Ordinary Town]]
 - [[Ordinary Mafia]]
 - _there is no Neutral aligned ordinary role._
 
-## Town-Aligned Power Roles
+### Town-Aligned Power Roles
 These Power Roles have useful abilities which help the Town investigate, prevent, and kill Mafia members.
 - [[Detective]]: investigates a player every night to determine alignment
 - [[Doctor]]: can give a player temporary immunity for a night
@@ -27,13 +27,13 @@ These Power Roles have useful abilities which help the Town investigate, prevent
 - [[Tracker]]: can see who a player targets
 - [[Watcher]]: can see who targets a player
 
-## Mafia-Aligned Power Roles
+### Mafia-Aligned Power Roles
 These Power Roles have useful abilities which help the Mafia in disabling the Town's Power Roles.
 - [[Shaman]]: also called a **roleblocker**, the Shaman can disable a player's abilities for a night
 - [[Bus Driver]]: pulls the ol' switcheroo and swaps around players so that PRs target the wrong person
 - [[Traitor]]: has no ability, a nerfed Mafia player without a vote and doesn't know who the Mafia are
 
-## Neutral-Aligned Power Roles
+### Neutral-Aligned Power Roles
 These Power Roles all have unique Win Conditions.
 - [[Thief]]: steals abilities to win
 - [[Jester]]: must get themselves lynched to win, has no abilities

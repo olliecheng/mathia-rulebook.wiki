@@ -1,3 +1,5 @@
+↩ Return to [[Roles]]
+
 > **🏡 Town Aligned**
 
 Every night, the Vigilante and the Suicide Bomber have the option of killing a player. The Vigilante's shot can be saved by the doctor. However, the Suicide Bomber's kill cannot be saved by the Doctor.

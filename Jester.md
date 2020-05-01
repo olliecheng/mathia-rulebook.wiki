@@ -1,4 +1,10 @@
-The Jester's win condition is being lynched. Upon meeting this win condition they commit suicide. 
-The Jester does not win if they are shot by a power role. 
+↩ Return to [[Roles]]
 
-Currently one cannot be assigned the Jester role. The [[Executioner]] becomes the Jester if their target is shot. 
+> **🚧 Neutral Aligned**
+
+The Jester's win condition is being lynched. The Jester does not win if they are killed by non-lynch methods. 
+
+Currently the Jester role is out of play. 
+
+### Interactions
+The Jester has no interactions. 

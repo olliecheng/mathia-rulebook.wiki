@@ -38,3 +38,5 @@ These Power Roles all have unique Win Conditions.
 - [[Thief]]: steals abilities to win
 - [[Jester]]: must get themselves lynched to win, has no abilities
 - [[Executioner]]: must get their assigned target lynched to win, has no abilities
+
+The following is a template for making new roles: [[New Role Template]]

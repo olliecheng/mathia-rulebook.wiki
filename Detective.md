@@ -9,6 +9,6 @@ Every night, the Detective can choose a target to investigate. They will be info
  **Result:** `Detective returns "Mafia"`
 - `Detective → Neutral Aligned`  
  **Result:** `Detective returns "Town"`
-- `Detective → Ordinary Town`, `Shaman → Detective`  
+- `Detective → X`, `Shaman → Detective`  
  **Result:** `Detective returns "Shaman'd"`  
  If Shaman targets Detective, the Detective's action is blocked, and they are made aware of this.  

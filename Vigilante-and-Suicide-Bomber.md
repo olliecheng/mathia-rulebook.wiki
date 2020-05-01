@@ -24,3 +24,6 @@ There are no restrictions on who the Vigilante and Suicide Bomber can target.
 - `Suicide Bomber → X`, `Doctor → X`  
  **Result:** `Suicide Bomber and X both die`  
  Doctor cannot save from Suicide Bomber attacks
+- `Suicide Bomber → Mafia A`, `Mafia A → X`, where X is not the Suicide Bomber
+ **Result:** `Mafia A dies`, `Suicide Bomber dies`, `X does not die`  
+ If Mafia A was chosen to kill X and Suicide Bomber targets them, X will not die; the mafia cannot switch their killer.

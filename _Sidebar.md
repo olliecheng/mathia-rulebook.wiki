@@ -1,6 +1,6 @@
-[[Home]]
+**[[Home]]**
 
-[[About Mafia]]  
-[[General Rules]]  
-[[How to Play]]  
-[[Roles]]  
+**[[About Mafia]]**  
+**[[General Rules]]**  
+**[[How to Play]]**  
+**[[Roles]]**  

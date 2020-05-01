@@ -1,4 +1,4 @@
-**The Mathia Rulebook**
+**The Mathia Rulebook**  
 **[[Home]]**
 
 **[[About Mafia]]**  

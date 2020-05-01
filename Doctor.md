@@ -1,3 +1,5 @@
+↩ Return to [[Roles]]
+
 > **🏡 Town Aligned**
 
 Every night, the Doctor can target a player and give them almost full immunity, from every form of death except the Suicide Bomber.

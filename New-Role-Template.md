@@ -1,4 +1,6 @@
 ```md
+↩ Return to [[Roles]]
+
 > **🏡 Town Aligned**
 **or**
 > **🗡 Mafia Aligned**
@@ -18,6 +20,7 @@ THERE IS A SPACE BEFORE RESULT AND EXPLANATION
  **Result:** `Result goes here, in code blocks`  
  Explanation
 ```
+↩ Return to [[Roles]]
 
 > **🏡 Town Aligned**
 

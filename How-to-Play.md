@@ -17,7 +17,8 @@ Mathia operates on a "real-life" simulation. That is, each real life night, a ly
 
 The game cycle runs as follows:
 1. Town lynch through a voting process (see **Voting**)
-2. **Mafia and Vigilante make a kill** and, if possible, **Doctor saves**
+2. **Suicide bomber may make a kill** (which Doctor cannot save)
+2. **Mafia and Vigilante may make a kill** and, if possible, **Doctor saves**
 3. **Other Power Roles perform their actions**
 
 ## Voting

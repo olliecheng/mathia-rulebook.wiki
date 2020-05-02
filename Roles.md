@@ -31,7 +31,7 @@ These Power Roles have useful abilities which help the Town investigate, prevent
 These Power Roles have useful abilities which help the Mafia in disabling the Town's Power Roles.
 - [[Shaman]]: also called a **roleblocker**, the Shaman can disable a player's abilities for a night
 - [[Bus Driver]]: pulls the ol' switcheroo and swaps around players so that PRs target the wrong person
-- [[Traitor]]: has no ability, a nerfed Mafia player without a vote and doesn't know who the Mafia are
+- [[Traitor]]: has no ability, a nerfed Mafia player without a vote in mafia kills and doesn't know who the Mafia are
 
 ### Neutral-Aligned Power Roles
 These Power Roles all have unique Win Conditions.
